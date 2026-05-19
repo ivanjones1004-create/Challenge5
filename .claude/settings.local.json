@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'platform=iOS Simulator,name=iPhone 17' build)",
+      "Read(//Users/lolacee/Library/Mobile Documents/com~apple~CloudDocs/Chall 5/Resource Folder/Challenge5/**)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'generic/platform=iOS Simulator' -quiet build)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'generic/platform=iOS Simulator' build)",
+      "Read(//Users/lolacee/Downloads/**)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'platform=iOS Simulator,name=iPhone 16' test-without-building)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'platform=iOS Simulator,id=79A193B8-90CD-4D53-A93F-25F515F9EC90' build-for-testing)",
+      "Bash(/Applications/Blender.app/Contents/MacOS/Blender --background \"/Users/lolacee/Untitled.blend\" --python /tmp/mannequin_shapekeys.py)",
+      "Bash(unzip -p \"/Users/lolacee/Library/Mobile Documents/com~apple~CloudDocs/Chall 5/Resource Folder/Challenge5/Challenge5/Resources/Models/mannequin.usdz\" \"*.usda\")",
+      "Bash(grep -iE \"^[A-Za-z][A-Za-z0-9_]{2,20}$\")",
+      "Bash(/Applications/Blender.app/Contents/MacOS/Blender --background --python /tmp/inspect_usdz.py)",
+      "Bash(xcodebuild -scheme Challenge5 -destination \"platform=iOS Simulator,name=iPhone 16\" -configuration Debug build)",
+      "Bash(xcrun simctl *)",
+      "Bash(xcodebuild -scheme Challenge5 -destination \"id=2D353DAC-A98F-402E-AEF2-9E61D97A57FE\" -configuration Debug build)",
+      "Bash(grep -v \"^$\")",
+      "Bash(xcodebuild -showsdks)",
+      "Bash(xcodebuild -scheme Challenge5 -sdk iphonesimulator26.1 -destination \"platform=iOS Simulator,id=2D353DAC-A98F-402E-AEF2-9E61D97A57FE\" -configuration Debug build)",
+      "Bash(xcode-select -p)",
+      "Bash(xcodebuild -version)",
+      "Bash(xcodebuild -scheme Challenge5 -sdk iphonesimulator26.1 ONLY_ACTIVE_ARCH=NO -configuration Debug build)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'platform=iOS Simulator,name=iPhone 16' -quiet build)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -destination 'platform=iOS Simulator,name=iPhone 17' -quiet build)",
+      "Bash(xcodebuild -project Challenge5.xcodeproj -scheme Challenge5 -configuration Release -destination 'generic/platform=iOS' -skipPackagePluginValidation build)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git checkout *)"
+    ]
+  }
+}
